@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="http://iptv-content.rv77.pw/epg.xml.gz"
 #EXTINF:0,Первый канал HD
-https://ru01.plinkspile.cc/128/index.m3u8?token=Wbn4F4TRQwK8mZ
+https://ru02.plinkspile.cc/128/index.m3u8?token=Wbn4F4TRQwK8mZ
 #EXTINF:0,НТВ HD
 https://ru01.plinkspile.cc/253/index.m3u8?token=Wbn4F4TRQwK8mZ
 #EXTINF:0,Россия 1 HD
